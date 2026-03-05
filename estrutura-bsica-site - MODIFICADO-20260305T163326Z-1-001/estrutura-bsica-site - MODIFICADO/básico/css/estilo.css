@@ -1,0 +1,83 @@
+.site-header {
+  background-color: #FFDCDC;
+  padding: 0.5px;
+}
+
+.fonte-titulo {
+ font-family: Georgia, serif;
+  color: rgb(0, 0, 0);
+  text-align: center;                                   
+}
+
+.container {
+  width: 80%;
+  margin: 0 auto;
+}
+
+  .menu ul {
+    list-style: none;        
+    margin: 10;               
+    display: flex; 
+     justify-content: center;        
+  
+}
+
+.menu li a {
+    text-decoration: none;   
+    color: #D52484;           
+    padding: 5px 10px;      
+    
+}
+
+
+
+.site-main {
+  padding: 15px;
+  font-family: 'Trebuchet MS', sans-serif;
+  font-size: 16px;              
+  text-align: center;
+  color: #850E35; 
+  
+}
+
+.texto {
+  color: #000;
+}
+
+.fonte{
+  font-family: 'Trebuchet MS', sans-serif;
+}
+
+.content {
+  background-color: #FFF5E4;
+  padding: 9px;
+  border-radius: 5px;
+  color: #000;
+  font-size: 15px;
+  width: 800px;
+  margin: 0 auto;
+ 
+ 
+}
+
+
+.produto {
+  display: inline-block;
+  text-align: center;
+  margin: 20px;
+}
+
+.icone-flor{
+  width: 300px;
+  height: auto;
+}
+
+.site-footer {
+  background-color: #FFC4C4;
+  padding: 10px;
+  text-align: center;
+  width: 100%;
+  margin-top: 50px;
+}
+
+
